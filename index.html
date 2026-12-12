@@ -1,30 +1,256 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mapa de rampas accesibles</title>
-  <style>
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center;
-           font-family: system-ui, sans-serif; background: #F2EEF2; color: #1E2A33; }
-    main { text-align: center; padding: 2rem; width: min(92vw, 900px); }
-    h1 { color: #8E3B85; margin: 0 0 .5rem; }
-    .video { margin-top: 1.5rem; aspect-ratio: 16 / 9; width: 100%;
-             border-radius: 12px; overflow: hidden; background: #000; }
-    .video iframe { width: 100%; height: 100%; border: 0; display: block; }
-  </style>
-</head>
-<body>
-  <main>
-    <h1>Mapa de rampas accesibles</h1>
-    <p>Próximamente. Auditoría urbana accesible · UdeSA · I308 Visión Artificial</p>
-    <div class="video">
-      <iframe
-        src="https://www.youtube-nocookie.com/embed/M0r8RNhxSOg?autoplay=1&mute=1&loop=1&playlist=M0r8RNhxSOg&playsinline=1"
-        title="Mike Wazowski cantando Pense em mim"
-        allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
-        allowfullscreen></iframe>
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Mapa del estado de las rampas de esquina en la zona norte del Gran Buenos Aires." />
+    <meta name="theme-color" content="#8e3b85" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#5e2758" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <!-- Atkinson Hyperlegible Next: hecha por el Braille Institute para baja visión -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;800&display=swap" />
+    <title>Mapa de rampas</title>
+    <script type="module" crossorigin src="./assets/index-5REMsy_d.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CAut7RGu.css">
+  </head>
+  <body class="flex h-dvh flex-col overflow-hidden" data-vista="mapa">
+    <a href="#lista-titulo" id="saltar" class="saltar">Ir a la lista de puntos</a>
+
+    <!-- Barra de arriba: nombre, mapa/lista, 3D y filtros -->
+    <header class="encabezado z-20 flex items-center py-2">
+      <h1 class="nombre-app mr-auto">
+        <!-- Perfil de una rampa: vereda, bajada y calle -->
+        <svg class="glifo" width="30" height="20" viewBox="0 0 30 20" aria-hidden="true" focusable="false">
+          <path d="M1 5h10l9 10h9v4H1z" />
+        </svg>
+        Rampas<span class="sr-only">: estado de las rampas de esquina en la zona norte</span>
+      </h1>
+      <div class="segmento" role="group" aria-label="Forma de ver los puntos">
+        <button type="button" id="ver-mapa" aria-pressed="true">Mapa</button>
+        <button type="button" id="ver-lista" aria-pressed="false">Lista</button>
+      </div>
+      <!-- Solo aparece si el navegador tiene WebGL2 (main.ts) -->
+      <button type="button" id="ver-3d" class="boton boton-compacto boton-alternar" aria-pressed="false" hidden>
+        <svg class="max-[439px]:hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12v9M12 12 4 7.5" />
+        </svg>
+        <span><span class="sr-only">Vista </span>3D</span>
+      </button>
+      <button type="button" id="abrir-filtros" class="boton boton-compacto relative" aria-haspopup="dialog">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" aria-hidden="true" focusable="false">
+          <path d="M4 6h16M7 12h10M10 18h4" />
+        </svg>
+        <span class="max-[439px]:sr-only">Filtros</span>
+        <span id="filtros-activos" class="punto-activo" hidden><span class="sr-only">(hay filtros activos)</span></span>
+      </button>
+    </header>
+
+    <!-- Resumen: cuántos puntos se ven y de qué tipo. Cambia con los filtros. -->
+    <div class="resumen z-10">
+      <p class="cifras" aria-hidden="true">
+        <span class="cifra"><b id="cifra-puntos">0</b><span id="cifra-de" hidden> de <b id="cifra-total">0</b></span>
+          <span id="cifra-puntos-texto">puntos</span></span>
+        <span class="cifra cifra-opcional"><b id="cifra-con-rampa">0</b> con rampa</span>
+        <span class="cifra"><span data-icono="problemas" data-tamano="16"></span><b id="cifra-problemas">0</b> con problemas</span>
+        <span class="cifra"><span data-icono="sin_rampa" data-tamano="16"></span><b id="cifra-sin-rampa">0</b> sin rampa</span>
+      </p>
+      <p id="resumen-texto" class="sr-only"></p>
+      <button type="button" id="quitar-filtros" class="enlace ml-auto" data-accion="limpiar-filtros" hidden>
+        Quitar filtros
+      </button>
     </div>
-  </main>
-</body>
+
+    <main class="relative min-h-0 flex-1 overflow-clip">
+      <!-- Vista de mapa -->
+      <section id="vista-mapa" class="absolute inset-0" aria-labelledby="mapa-titulo">
+        <h2 id="mapa-titulo" class="sr-only">Mapa</h2>
+        <p class="sr-only">
+          Cada punto del mapa es un botón. Con lector de pantalla es más cómodo usar la vista de lista.
+        </p>
+        <!-- MapLibre le pone position: relative, por eso el tamaño va con h-full y w-full -->
+        <div id="mapa" class="h-full w-full"></div>
+
+        <div id="leyenda" class="flota absolute left-3 top-3 z-10 max-w-[15rem] rounded-xl px-3">
+          <!-- Desplegable: abierta en pantallas anchas, cerrada en el celular (main.ts) -->
+          <details id="leyenda-detalle" class="desplegable" open>
+          <summary class="leyenda-resumen"><h2 class="text-sm font-semibold">Referencias</h2></summary>
+          <ul id="leyenda-items" class="space-y-1 text-sm"></ul>
+          <!-- Solo en 3D: cómo leer las pilas de bloques (vista3d.ts) -->
+          <div class="solo-3d leyenda-3d mt-2 border-t border-linea pt-2 text-sm">
+            <div class="flex items-end gap-2">
+              <!-- Disco verde, una pila de dos bloques con uno hueco arriba, y el muro -->
+              <svg class="shrink-0" width="44" height="34" viewBox="0 0 44 34" aria-hidden="true" focusable="false">
+                <rect x="1" y="30" width="10" height="3" rx="1" style="fill: var(--estado-ok)" />
+                <rect x="16" y="26" width="9" height="7" style="fill: var(--grupo-silla)" />
+                <rect x="16" y="17.5" width="9" height="7" style="fill: var(--grupo-dificil)" />
+                <rect x="17.75" y="11.75" width="5.5" height="4" class="muestra-hueca-svg" />
+                <rect x="31" y="1" width="12" height="32" style="fill: var(--estado-sin)" />
+              </svg>
+              <p>Un bloque por problema: cuanto más alta la pila, más difícil cruzar.</p>
+            </div>
+            <ul class="mt-1.5 space-y-0.5">
+              <li class="flex items-center gap-2"><span class="muestra muestra-silla" aria-hidden="true"></span>Puede frenar una silla de ruedas</li>
+              <li class="flex items-center gap-2"><span class="muestra muestra-dificil" aria-hidden="true"></span>Hace más difícil cruzar</li>
+              <li class="flex items-center gap-2"><span class="muestra muestra-ciegos" aria-hidden="true"></span>Falta aviso para personas ciegas</li>
+              <li id="leyenda-modelo" class="flex items-center gap-2" hidden>
+                <span class="muestra muestra-hueca" aria-hidden="true"></span>Fino y hueco: lo estima el modelo, sin confirmar
+              </li>
+            </ul>
+            <label id="leyenda-ver-modelo" class="interruptor" hidden>
+              <input type="checkbox" id="ver-modelo" checked />
+              Mostrar lo que estima el modelo
+            </label>
+          </div>
+          </details>
+        </div>
+
+        <button type="button" id="ver-todo" class="boton flota absolute right-3 top-3 z-10">Ver todos</button>
+
+        <button type="button" id="abrir-ruta" class="boton boton-ruta" aria-controls="ruta" aria-expanded="false">
+          <!-- Dos puntos unidos por un camino -->
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <circle cx="6" cy="19" r="2.5" /><circle cx="18" cy="5" r="2.5" />
+            <path d="M8.5 19H16a3.5 3.5 0 0 0 0-7H8a3.5 3.5 0 0 1 0-7h7.5" />
+          </svg>
+          Buscar recorrido
+        </button>
+
+        <!-- Recorrido entre dos puntos que evita las esquinas con problemas (recorrido.ts y ruteo.ts) -->
+        <section id="ruta" class="ruta flota" aria-labelledby="ruta-titulo" hidden>
+          <header class="ruta-cabeza">
+            <h2 id="ruta-titulo" tabindex="-1">Recorrido</h2>
+            <button type="button" id="ruta-cerrar" class="boton-icono -mr-2" aria-label="Cerrar recorrido">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" aria-hidden="true" focusable="false">
+                <path d="M6 6l12 12M18 6 6 18" />
+              </svg>
+            </button>
+          </header>
+          <div class="ruta-cuerpo">
+            <fieldset class="ruta-perfil">
+              <legend class="sr-only">Para quién es el recorrido</legend>
+              <label><input type="radio" name="perfil" value="silla" checked /><span>En silla de ruedas</span></label>
+              <label><input type="radio" name="perfil" value="ciegos" /><span>Persona ciega</span></label>
+            </fieldset>
+            <div class="ruta-extremos">
+              <div class="ruta-extremo">
+                <span class="letra-ruta letra-desde" aria-hidden="true">A</span>
+                <label for="ruta-desde" class="sr-only">Desde</label>
+                <select id="ruta-desde" class="campo"></select>
+                <button type="button" id="ruta-elegir-desde" class="boton-icono boton-mira" aria-pressed="false"
+                  aria-label="Marcar la partida en el mapa">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" aria-hidden="true" focusable="false">
+                    <circle cx="12" cy="12" r="7" /><path d="M12 1v5M12 18v5M1 12h5M18 12h5" />
+                  </svg>
+                </button>
+              </div>
+              <div class="ruta-extremo">
+                <span class="letra-ruta letra-hasta" aria-hidden="true">B</span>
+                <label for="ruta-hasta" class="sr-only">Hasta</label>
+                <select id="ruta-hasta" class="campo"></select>
+                <button type="button" id="ruta-elegir-hasta" class="boton-icono boton-mira" aria-pressed="false"
+                  aria-label="Marcar la llegada en el mapa">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" aria-hidden="true" focusable="false">
+                    <circle cx="12" cy="12" r="7" /><path d="M12 1v5M12 18v5M1 12h5M18 12h5" />
+                  </svg>
+                </button>
+              </div>
+              <button type="button" id="ruta-invertir" class="boton-icono ruta-invertir" aria-label="Invertir partida y llegada">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M8 4v16M4 8l4-4 4 4M16 20V4M12 16l4 4 4-4" />
+                </svg>
+              </button>
+            </div>
+            <p id="ruta-ayuda" class="ruta-ayuda"></p>
+            <div id="ruta-resultado" class="ruta-resultado"></div>
+          </div>
+        </section>
+      </section>
+
+      <!-- Vista de lista: alternativa accesible al mapa -->
+      <section id="vista-lista" class="absolute inset-0 z-20 overflow-y-auto bg-fondo" aria-labelledby="lista-titulo" hidden>
+        <div class="contenido-lista mx-auto max-w-2xl px-4 pb-8 pt-4">
+          <h2 id="lista-titulo" tabindex="-1" class="text-xl font-bold">Puntos</h2>
+          <p id="lista-cuenta" class="text-suave"></p>
+          <div id="lista-contenido"></div>
+        </div>
+      </section>
+
+      <!-- Panel de detalle: hoja inferior en el celular, columna a la derecha en pantallas anchas -->
+      <aside id="panel" class="panel" aria-labelledby="panel-titulo" hidden>
+        <header class="flex items-start gap-3 border-b border-linea px-4 pb-3 pt-3">
+          <span id="panel-icono" class="mt-0.5 shrink-0" aria-hidden="true"></span>
+          <div class="min-w-0 flex-1">
+            <h2 id="panel-titulo" tabindex="-1" class="text-lg font-bold leading-snug"></h2>
+            <p id="panel-subtitulo" class="text-sm text-suave"></p>
+          </div>
+          <button type="button" id="panel-cerrar" class="boton-icono -mr-2 -mt-1" aria-label="Cerrar detalle">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" aria-hidden="true" focusable="false">
+              <path d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </button>
+        </header>
+
+        <div id="panel-contenido" class="panel-contenido"></div>
+
+        <footer class="flex items-center gap-2 border-t border-linea px-3 py-2">
+          <button type="button" id="panel-anterior" class="boton-icono border border-borde" aria-label="Punto anterior">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M15 5l-7 7 7 7" />
+            </svg>
+          </button>
+          <button type="button" id="panel-ruta" class="boton boton-principal flex-1">Llegar acá</button>
+          <a id="panel-llegar" class="boton-icono border border-borde" target="_blank" rel="noopener"
+            aria-label="Cómo llegar con Google Maps (se abre en otra pestaña)" title="Abrir en Google Maps">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" />
+            </svg>
+          </a>
+          <button type="button" id="panel-siguiente" class="boton-icono border border-borde" aria-label="Punto siguiente">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </footer>
+      </aside>
+    </main>
+
+    <!-- Filtros: hoja inferior en el celular, ventana centrada en pantallas anchas -->
+    <dialog id="filtros" class="hoja" aria-labelledby="filtros-titulo">
+      <form id="form-filtros" method="dialog" class="flex max-h-[inherit] flex-col">
+        <header class="flex items-center justify-between border-b border-linea px-4 py-2">
+          <h2 id="filtros-titulo" class="text-lg font-bold">Filtros</h2>
+          <button type="submit" value="cerrar" class="boton-icono -mr-2" aria-label="Cerrar filtros">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" aria-hidden="true" focusable="false">
+              <path d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </button>
+        </header>
+        <div id="filtros-campos" class="min-h-0 flex-1 space-y-4 overflow-y-auto px-4 py-3"></div>
+        <p id="filtros-resumen" class="sr-only" role="status"></p>
+        <footer class="flex gap-2 border-t border-linea px-4 py-3">
+          <button type="button" class="boton" data-accion="limpiar-filtros">Quitar filtros</button>
+          <button type="submit" value="listo" id="filtros-ver" class="boton boton-principal flex-1">Ver puntos</button>
+        </footer>
+      </form>
+    </dialog>
+
+    <p id="anuncio" class="sr-only" role="status"></p>
+    <div id="aviso" class="aviso" role="alert" hidden></div>
+
+  </body>
 </html>

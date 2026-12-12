@@ -1,0 +1,4608 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.542115,
+     -34.4507733
+    ]
+   },
+   "properties": {
+    "id": "9d0aa981-6aad-4e2f-83fd-ca7893afb93f",
+    "creado": "2026-11-18T11:32:54.949798+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4218,
+     "y": 0.4081
+    },
+    "tags": [
+     "not_enough_landing_space",
+     "not_level_with_street",
+     "tactile_warning"
+    ],
+    "precision_m": 7.42,
+    "notas": null,
+    "foto": "datos/fotos/800/9d0aa981-6aad-4e2f-83fd-ca7893afb93f.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/9d0aa981-6aad-4e2f-83fd-ca7893afb93f.webp",
+    "prediccion": {
+     "presencia": 0.992,
+     "tags": {
+      "missing_tactile_warning": 0.942,
+      "points_into_traffic": 0.678,
+      "narrow": 0.31,
+      "surface_problem": 0.427,
+      "not_enough_landing_space": 0.445,
+      "not_level_with_street": 0.705,
+      "pooled_water": 0.723
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "surface_problem",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5423567,
+     -34.4509017
+    ]
+   },
+   "properties": {
+    "id": "0ce698f4-03ff-40e5-9e89-a9786a063bb8",
+    "creado": "2026-11-18T11:34:12.251326+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.498,
+     "y": 0.4081
+    },
+    "tags": [
+     "not_enough_landing_space",
+     "not_level_with_street",
+     "tactile_warning"
+    ],
+    "precision_m": 7.884,
+    "notas": null,
+    "foto": "datos/fotos/800/0ce698f4-03ff-40e5-9e89-a9786a063bb8.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/0ce698f4-03ff-40e5-9e89-a9786a063bb8.webp",
+    "prediccion": {
+     "presencia": 0.9,
+     "tags": {
+      "missing_tactile_warning": 0.966,
+      "points_into_traffic": 0.257,
+      "narrow": 0.353,
+      "surface_problem": 0.409,
+      "not_enough_landing_space": 0.044,
+      "not_level_with_street": 0.816,
+      "pooled_water": 0.614
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.542145,
+     -34.451
+    ]
+   },
+   "properties": {
+    "id": "82d816b3-c35d-4756-82f7-86bcd9bfd18e",
+    "creado": "2026-11-18T11:35:50.515674+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4754,
+     "y": 0.4984
+    },
+    "tags": [
+     "not_enough_landing_space",
+     "not_level_with_street",
+     "tactile_warning"
+    ],
+    "precision_m": 7.466,
+    "notas": null,
+    "foto": "datos/fotos/800/82d816b3-c35d-4756-82f7-86bcd9bfd18e.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/82d816b3-c35d-4756-82f7-86bcd9bfd18e.webp",
+    "prediccion": {
+     "presencia": 0.92,
+     "tags": {
+      "missing_tactile_warning": 0.952,
+      "points_into_traffic": 0.021,
+      "narrow": 0.688,
+      "surface_problem": 0.495,
+      "not_enough_landing_space": 0.069,
+      "not_level_with_street": 0.754,
+      "pooled_water": 0.483
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5420867,
+     -34.4509183
+    ]
+   },
+   "properties": {
+    "id": "177f0602-ff51-497a-a10d-2a5a248aeafc",
+    "creado": "2026-11-18T11:37:26.650906+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4048,
+     "y": 0.4645
+    },
+    "tags": [
+     "not_level_with_street",
+     "tactile_warning"
+    ],
+    "precision_m": 4.9,
+    "notas": "hay un poste al costado que puede dificultar el paso",
+    "foto": "datos/fotos/800/177f0602-ff51-497a-a10d-2a5a248aeafc.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/177f0602-ff51-497a-a10d-2a5a248aeafc.webp",
+    "prediccion": {
+     "presencia": 0.97,
+     "tags": {
+      "missing_tactile_warning": 0.97,
+      "points_into_traffic": 0.864,
+      "narrow": 0.107,
+      "surface_problem": 0.545,
+      "not_enough_landing_space": 0.043,
+      "not_level_with_street": 0.757,
+      "pooled_water": 0.783
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "surface_problem",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5419954,
+     -34.4508444
+    ]
+   },
+   "properties": {
+    "id": "e7b6e4b4-41f5-43ed-baa3-a98e7b3bcb17",
+    "creado": "2026-11-18T11:38:38.009563+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.5093,
+     "y": 0.4683
+    },
+    "tags": [
+     "not_level_with_street",
+     "tactile_warning"
+    ],
+    "precision_m": 7.9,
+    "notas": null,
+    "foto": "datos/fotos/800/e7b6e4b4-41f5-43ed-baa3-a98e7b3bcb17.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/e7b6e4b4-41f5-43ed-baa3-a98e7b3bcb17.webp",
+    "prediccion": {
+     "presencia": 0.94,
+     "tags": {
+      "missing_tactile_warning": 0.728,
+      "points_into_traffic": 0.347,
+      "narrow": 0.404,
+      "surface_problem": 0.409,
+      "not_enough_landing_space": 0.075,
+      "not_level_with_street": 0.804,
+      "pooled_water": 0.493
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5419944,
+     -34.4508023
+    ]
+   },
+   "properties": {
+    "id": "8e0d8e26-3791-4a38-8b9f-e2eff85f852e",
+    "creado": "2026-11-18T11:39:48.03136+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.5234,
+     "y": 0.4156
+    },
+    "tags": [
+     "not_enough_landing_space",
+     "not_level_with_street",
+     "tactile_warning"
+    ],
+    "precision_m": 7.685,
+    "notas": null,
+    "foto": "datos/fotos/800/8e0d8e26-3791-4a38-8b9f-e2eff85f852e.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/8e0d8e26-3791-4a38-8b9f-e2eff85f852e.webp",
+    "prediccion": {
+     "presencia": 0.903,
+     "tags": {
+      "missing_tactile_warning": 0.989,
+      "points_into_traffic": 0.287,
+      "narrow": 0.461,
+      "surface_problem": 0.498,
+      "not_enough_landing_space": 0.078,
+      "not_level_with_street": 0.792,
+      "pooled_water": 0.592
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5412784,
+     -34.4505011
+    ]
+   },
+   "properties": {
+    "id": "e44ace7b-7b09-42c4-9659-f4c7a86c7ca9",
+    "creado": "2026-11-18T11:41:46.595762+00:00",
+    "presencia": false,
+    "punto": null,
+    "tags": [],
+    "precision_m": 6.66,
+    "notas": null,
+    "foto": "datos/fotos/800/e44ace7b-7b09-42c4-9659-f4c7a86c7ca9.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/e44ace7b-7b09-42c4-9659-f4c7a86c7ca9.webp",
+    "prediccion": {
+     "presencia": 0.156,
+     "tags": {
+      "missing_tactile_warning": 0.867,
+      "points_into_traffic": 0.753,
+      "narrow": 0.39,
+      "surface_problem": 0.883,
+      "not_enough_landing_space": 0.045,
+      "not_level_with_street": 0.744,
+      "pooled_water": 0.858
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5412647,
+     -34.4504749
+    ]
+   },
+   "properties": {
+    "id": "91ebcbe6-1fc1-4735-a567-4959b92222c4",
+    "creado": "2026-11-18T11:42:29.753434+00:00",
+    "presencia": false,
+    "punto": null,
+    "tags": [],
+    "precision_m": 7.089,
+    "notas": null,
+    "foto": "datos/fotos/800/91ebcbe6-1fc1-4735-a567-4959b92222c4.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/91ebcbe6-1fc1-4735-a567-4959b92222c4.webp",
+    "prediccion": {
+     "presencia": 0.08,
+     "tags": {
+      "missing_tactile_warning": 0.967,
+      "points_into_traffic": 0.664,
+      "narrow": 0.543,
+      "surface_problem": 0.815,
+      "not_enough_landing_space": 0.238,
+      "not_level_with_street": 0.718,
+      "pooled_water": 0.514
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.54032,
+     -34.4498482
+    ]
+   },
+   "properties": {
+    "id": "3df78fb6-00a6-4d66-af25-b811a486929c",
+    "creado": "2026-11-18T11:44:21.105762+00:00",
+    "presencia": false,
+    "punto": null,
+    "tags": [],
+    "precision_m": 7.904,
+    "notas": null,
+    "foto": "datos/fotos/800/3df78fb6-00a6-4d66-af25-b811a486929c.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/3df78fb6-00a6-4d66-af25-b811a486929c.webp",
+    "prediccion": {
+     "presencia": 0.024,
+     "tags": {
+      "missing_tactile_warning": 0.874,
+      "points_into_traffic": 0.281,
+      "narrow": 0.527,
+      "surface_problem": 0.837,
+      "not_enough_landing_space": 0.054,
+      "not_level_with_street": 0.754,
+      "pooled_water": 0.647
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5403342,
+     -34.44988
+    ]
+   },
+   "properties": {
+    "id": "737e14e2-4979-45f9-8451-a74623c8ed70",
+    "creado": "2026-11-18T11:44:44.255866+00:00",
+    "presencia": false,
+    "punto": null,
+    "tags": [],
+    "precision_m": 7.742,
+    "notas": null,
+    "foto": "datos/fotos/800/737e14e2-4979-45f9-8451-a74623c8ed70.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/737e14e2-4979-45f9-8451-a74623c8ed70.webp",
+    "prediccion": {
+     "presencia": 0.244,
+     "tags": {
+      "missing_tactile_warning": 0.965,
+      "points_into_traffic": 0.365,
+      "narrow": 0.6,
+      "surface_problem": 0.729,
+      "not_enough_landing_space": 0.332,
+      "not_level_with_street": 0.506,
+      "pooled_water": 0.206
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5394673,
+     -34.4494057
+    ]
+   },
+   "properties": {
+    "id": "8316f18f-7b52-4178-a7d6-52b421652e39",
+    "creado": "2026-11-18T11:47:08.454301+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4331,
+     "y": 0.3742
+    },
+    "tags": [
+     "missing_tactile_warning",
+     "not_enough_landing_space",
+     "not_level_with_street",
+     "points_into_traffic",
+     "surface_problem"
+    ],
+    "precision_m": 7.348,
+    "notas": null,
+    "foto": "datos/fotos/800/8316f18f-7b52-4178-a7d6-52b421652e39.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/8316f18f-7b52-4178-a7d6-52b421652e39.webp",
+    "prediccion": {
+     "presencia": 0.412,
+     "tags": {
+      "missing_tactile_warning": 0.999,
+      "points_into_traffic": 0.808,
+      "narrow": 0.683,
+      "surface_problem": 0.943,
+      "not_enough_landing_space": 0.543,
+      "not_level_with_street": 0.835,
+      "pooled_water": 0.933
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "surface_problem",
+      "not_enough_landing_space",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5394547,
+     -34.4493987
+    ]
+   },
+   "properties": {
+    "id": "f9cf1b4d-d46b-408f-9163-5b4c717140d8",
+    "creado": "2026-11-18T11:47:41.080474+00:00",
+    "presencia": false,
+    "punto": null,
+    "tags": [],
+    "precision_m": 7.219,
+    "notas": null,
+    "foto": "datos/fotos/800/f9cf1b4d-d46b-408f-9163-5b4c717140d8.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/f9cf1b4d-d46b-408f-9163-5b4c717140d8.webp",
+    "prediccion": {
+     "presencia": 0.57,
+     "tags": {
+      "missing_tactile_warning": 0.962,
+      "points_into_traffic": 0.567,
+      "narrow": 0.574,
+      "surface_problem": 0.723,
+      "not_enough_landing_space": 0.445,
+      "not_level_with_street": 0.553,
+      "pooled_water": 0.305
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5373458,
+     -34.4483433
+    ]
+   },
+   "properties": {
+    "id": "a25b03f3-fee4-4fb4-b3e4-278f043d1504",
+    "creado": "2026-11-18T11:51:32.510064+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.5093,
+     "y": 0.4419
+    },
+    "tags": [
+     "not_enough_landing_space",
+     "tactile_warning"
+    ],
+    "precision_m": 7.266,
+    "notas": null,
+    "foto": "datos/fotos/800/a25b03f3-fee4-4fb4-b3e4-278f043d1504.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/a25b03f3-fee4-4fb4-b3e4-278f043d1504.webp",
+    "prediccion": {
+     "presencia": 0.967,
+     "tags": {
+      "missing_tactile_warning": 0.797,
+      "points_into_traffic": 0.292,
+      "narrow": 0.333,
+      "surface_problem": 0.673,
+      "not_enough_landing_space": 0.025,
+      "not_level_with_street": 0.77,
+      "pooled_water": 0.782
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "surface_problem",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5373148,
+     -34.4484018
+    ]
+   },
+   "properties": {
+    "id": "12d3b00e-4a82-4683-8ebf-e28546842d20",
+    "creado": "2026-11-18T11:52:32.872788+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.45,
+     "y": 0.314
+    },
+    "tags": [
+     "not_enough_landing_space",
+     "not_level_with_street",
+     "surface_problem",
+     "tactile_warning"
+    ],
+    "precision_m": 7.962,
+    "notas": null,
+    "foto": "datos/fotos/800/12d3b00e-4a82-4683-8ebf-e28546842d20.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/12d3b00e-4a82-4683-8ebf-e28546842d20.webp",
+    "prediccion": {
+     "presencia": 0.923,
+     "tags": {
+      "missing_tactile_warning": 0.992,
+      "points_into_traffic": 0.483,
+      "narrow": 0.301,
+      "surface_problem": 0.791,
+      "not_enough_landing_space": 0.115,
+      "not_level_with_street": 0.867,
+      "pooled_water": 0.319
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5372895,
+     -34.448381
+    ]
+   },
+   "properties": {
+    "id": "69dc6f27-150c-4467-ae90-e69a5435292c",
+    "creado": "2026-11-18T11:54:05.329023+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.5206,
+     "y": 0.4081
+    },
+    "tags": [
+     "not_enough_landing_space",
+     "not_level_with_street",
+     "tactile_warning"
+    ],
+    "precision_m": 7.732,
+    "notas": null,
+    "foto": "datos/fotos/800/69dc6f27-150c-4467-ae90-e69a5435292c.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/69dc6f27-150c-4467-ae90-e69a5435292c.webp",
+    "prediccion": {
+     "presencia": 0.959,
+     "tags": {
+      "missing_tactile_warning": 0.703,
+      "points_into_traffic": 0.121,
+      "narrow": 0.612,
+      "surface_problem": 0.481,
+      "not_enough_landing_space": 0.121,
+      "not_level_with_street": 0.729,
+      "pooled_water": 0.472
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5370143,
+     -34.4482763
+    ]
+   },
+   "properties": {
+    "id": "2b8ae890-d728-4468-a672-72ed9ca569ed",
+    "creado": "2026-11-18T11:55:34.602807+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4302,
+     "y": 0.3629
+    },
+    "tags": [
+     "not_level_with_street",
+     "surface_problem",
+     "tactile_warning"
+    ],
+    "precision_m": 5.422,
+    "notas": null,
+    "foto": "datos/fotos/800/2b8ae890-d728-4468-a672-72ed9ca569ed.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/2b8ae890-d728-4468-a672-72ed9ca569ed.webp",
+    "prediccion": {
+     "presencia": 0.997,
+     "tags": {
+      "missing_tactile_warning": 0.896,
+      "points_into_traffic": 0.507,
+      "narrow": 0.391,
+      "surface_problem": 0.022,
+      "not_enough_landing_space": 0.041,
+      "not_level_with_street": 0.61,
+      "pooled_water": 0.016
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5359878,
+     -34.4487391
+    ]
+   },
+   "properties": {
+    "id": "e7c8b93b-97e6-4430-a0e3-5a8593ed160f",
+    "creado": "2026-11-18T11:57:56.001761+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4895,
+     "y": 0.5737
+    },
+    "tags": [
+     "not_level_with_street",
+     "tactile_warning"
+    ],
+    "precision_m": 7.766,
+    "notas": null,
+    "foto": "datos/fotos/800/e7c8b93b-97e6-4430-a0e3-5a8593ed160f.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/e7c8b93b-97e6-4430-a0e3-5a8593ed160f.webp",
+    "prediccion": {
+     "presencia": 0.764,
+     "tags": {
+      "missing_tactile_warning": 0.537,
+      "points_into_traffic": 0.43,
+      "narrow": 0.14,
+      "surface_problem": 0.199,
+      "not_enough_landing_space": 0.034,
+      "not_level_with_street": 0.625,
+      "pooled_water": 0.636
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.53606,
+     -34.4487533
+    ]
+   },
+   "properties": {
+    "id": "e89ad4be-7670-48be-b42e-954bdce92970",
+    "creado": "2026-11-18T11:58:36.954709+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.3089,
+     "y": 0.5134
+    },
+    "tags": [
+     "not_enough_landing_space",
+     "not_level_with_street",
+     "tactile_warning"
+    ],
+    "precision_m": 5.8,
+    "notas": null,
+    "foto": "datos/fotos/800/e89ad4be-7670-48be-b42e-954bdce92970.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/e89ad4be-7670-48be-b42e-954bdce92970.webp",
+    "prediccion": {
+     "presencia": 0.996,
+     "tags": {
+      "missing_tactile_warning": 0.084,
+      "points_into_traffic": 0.064,
+      "narrow": 0.21,
+      "surface_problem": 0.02,
+      "not_enough_landing_space": 0.022,
+      "not_level_with_street": 0.62,
+      "pooled_water": 0.052
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5349104,
+     -34.4492909
+    ]
+   },
+   "properties": {
+    "id": "0c39c4a0-f852-4760-9e39-62cef62d42f7",
+    "creado": "2026-11-18T12:00:47.149942+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4161,
+     "y": 0.4608
+    },
+    "tags": [
+     "not_enough_landing_space",
+     "tactile_warning"
+    ],
+    "precision_m": 6.65,
+    "notas": null,
+    "foto": "datos/fotos/800/0c39c4a0-f852-4760-9e39-62cef62d42f7.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/0c39c4a0-f852-4760-9e39-62cef62d42f7.webp",
+    "prediccion": {
+     "presencia": 0.655,
+     "tags": {
+      "missing_tactile_warning": 0.692,
+      "points_into_traffic": 0.141,
+      "narrow": 0.37,
+      "surface_problem": 0.33,
+      "not_enough_landing_space": 0.051,
+      "not_level_with_street": 0.575,
+      "pooled_water": 0.453
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.53491,
+     -34.44931
+    ]
+   },
+   "properties": {
+    "id": "f6f2b9bf-dbff-40a5-af6c-5fdacf6bdb95",
+    "creado": "2026-11-18T12:01:31.15932+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4105,
+     "y": 0.2462
+    },
+    "tags": [
+     "not_enough_landing_space",
+     "not_level_with_street",
+     "tactile_warning"
+    ],
+    "precision_m": 4.9,
+    "notas": null,
+    "foto": "datos/fotos/800/f6f2b9bf-dbff-40a5-af6c-5fdacf6bdb95.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/f6f2b9bf-dbff-40a5-af6c-5fdacf6bdb95.webp",
+    "prediccion": {
+     "presencia": 0.994,
+     "tags": {
+      "missing_tactile_warning": 0.936,
+      "points_into_traffic": 0.227,
+      "narrow": 0.545,
+      "surface_problem": 0.206,
+      "not_enough_landing_space": 0.09,
+      "not_level_with_street": 0.797,
+      "pooled_water": 0.33
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5341731,
+     -34.4494568
+    ]
+   },
+   "properties": {
+    "id": "f0a989c1-89b4-4f5d-ba85-0a5c8aeb2f28",
+    "creado": "2026-11-18T12:03:18.118516+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.419,
+     "y": 0.472
+    },
+    "tags": [
+     "not_enough_landing_space",
+     "not_level_with_street",
+     "tactile_warning"
+    ],
+    "precision_m": 7.403,
+    "notas": null,
+    "foto": "datos/fotos/800/f0a989c1-89b4-4f5d-ba85-0a5c8aeb2f28.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/f0a989c1-89b4-4f5d-ba85-0a5c8aeb2f28.webp",
+    "prediccion": {
+     "presencia": 0.912,
+     "tags": {
+      "missing_tactile_warning": 0.814,
+      "points_into_traffic": 0.352,
+      "narrow": 0.254,
+      "surface_problem": 0.687,
+      "not_enough_landing_space": 0.078,
+      "not_level_with_street": 0.75,
+      "pooled_water": 0.647
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "surface_problem",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5339982,
+     -34.449468
+    ]
+   },
+   "properties": {
+    "id": "5ddc9e28-6de1-474f-a876-368aadb232f3",
+    "creado": "2026-11-18T12:04:08.160597+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4415,
+     "y": 0.4984
+    },
+    "tags": [
+     "not_enough_landing_space",
+     "not_level_with_street",
+     "steep",
+     "surface_problem",
+     "tactile_warning"
+    ],
+    "precision_m": 7.305,
+    "notas": null,
+    "foto": "datos/fotos/800/5ddc9e28-6de1-474f-a876-368aadb232f3.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/5ddc9e28-6de1-474f-a876-368aadb232f3.webp",
+    "prediccion": {
+     "presencia": 0.996,
+     "tags": {
+      "missing_tactile_warning": 0.227,
+      "points_into_traffic": 0.282,
+      "narrow": 0.49,
+      "surface_problem": 0.682,
+      "not_enough_landing_space": 0.029,
+      "not_level_with_street": 0.888,
+      "pooled_water": 0.301
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "narrow",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5332828,
+     -34.4487175
+    ]
+   },
+   "properties": {
+    "id": "16319208-0ff9-4e6d-8f00-f3ae58171a5c",
+    "creado": "2026-11-18T12:06:07.132241+00:00",
+    "presencia": false,
+    "punto": null,
+    "tags": [],
+    "precision_m": 6.6,
+    "notas": null,
+    "foto": "datos/fotos/800/16319208-0ff9-4e6d-8f00-f3ae58171a5c.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/16319208-0ff9-4e6d-8f00-f3ae58171a5c.webp",
+    "prediccion": {
+     "presencia": 0.232,
+     "tags": {
+      "missing_tactile_warning": 0.994,
+      "points_into_traffic": 0.251,
+      "narrow": 0.712,
+      "surface_problem": 0.947,
+      "not_enough_landing_space": 0.543,
+      "not_level_with_street": 0.655,
+      "pooled_water": 0.599
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "surface_problem",
+      "not_enough_landing_space",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5332428,
+     -34.4486696
+    ]
+   },
+   "properties": {
+    "id": "4abf6ba6-7dc5-4e58-bc5f-cda79a2f3f2c",
+    "creado": "2026-11-18T12:06:31.933246+00:00",
+    "presencia": false,
+    "punto": null,
+    "tags": [],
+    "precision_m": 6.2,
+    "notas": null,
+    "foto": "datos/fotos/800/4abf6ba6-7dc5-4e58-bc5f-cda79a2f3f2c.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/4abf6ba6-7dc5-4e58-bc5f-cda79a2f3f2c.webp",
+    "prediccion": {
+     "presencia": 0.116,
+     "tags": {
+      "missing_tactile_warning": 0.934,
+      "points_into_traffic": 0.301,
+      "narrow": 0.671,
+      "surface_problem": 0.48,
+      "not_enough_landing_space": 0.379,
+      "not_level_with_street": 0.545,
+      "pooled_water": 0.268
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5327022,
+     -34.4473367
+    ]
+   },
+   "properties": {
+    "id": "72a7c429-8db9-4f71-a233-0a2d5535f3d9",
+    "creado": "2026-11-18T12:09:03.368077+00:00",
+    "presencia": false,
+    "punto": null,
+    "tags": [],
+    "precision_m": 7.761,
+    "notas": null,
+    "foto": "datos/fotos/800/72a7c429-8db9-4f71-a233-0a2d5535f3d9.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/72a7c429-8db9-4f71-a233-0a2d5535f3d9.webp",
+    "prediccion": {
+     "presencia": 0.208,
+     "tags": {
+      "missing_tactile_warning": 0.868,
+      "points_into_traffic": 0.604,
+      "narrow": 0.381,
+      "surface_problem": 0.556,
+      "not_enough_landing_space": 0.462,
+      "not_level_with_street": 0.244,
+      "pooled_water": 0.934
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "surface_problem",
+      "not_enough_landing_space",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5326344,
+     -34.4472588
+    ]
+   },
+   "properties": {
+    "id": "7dc9ef76-4eb6-4423-9220-696e801db8c9",
+    "creado": "2026-11-18T12:09:35.615714+00:00",
+    "presencia": false,
+    "punto": null,
+    "tags": [],
+    "precision_m": 7.583,
+    "notas": null,
+    "foto": "datos/fotos/800/7dc9ef76-4eb6-4423-9220-696e801db8c9.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/7dc9ef76-4eb6-4423-9220-696e801db8c9.webp",
+    "prediccion": {
+     "presencia": 0.18,
+     "tags": {
+      "missing_tactile_warning": 0.928,
+      "points_into_traffic": 0.577,
+      "narrow": 0.44,
+      "surface_problem": 0.864,
+      "not_enough_landing_space": 0.386,
+      "not_level_with_street": 0.617,
+      "pooled_water": 0.949
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5307354,
+     -34.4460959
+    ]
+   },
+   "properties": {
+    "id": "d70b5570-eab6-45f1-9afe-1c0ea0f50e73",
+    "creado": "2026-11-18T12:12:42.349106+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.5657,
+     "y": 0.3027
+    },
+    "tags": [
+     "missing_tactile_warning",
+     "not_level_with_street",
+     "steep"
+    ],
+    "precision_m": 6.825,
+    "notas": null,
+    "foto": "datos/fotos/800/d70b5570-eab6-45f1-9afe-1c0ea0f50e73.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/d70b5570-eab6-45f1-9afe-1c0ea0f50e73.webp",
+    "prediccion": {
+     "presencia": 0.992,
+     "tags": {
+      "missing_tactile_warning": 0.872,
+      "points_into_traffic": 0.05,
+      "narrow": 0.474,
+      "surface_problem": 0.051,
+      "not_enough_landing_space": 0.123,
+      "not_level_with_street": 0.663,
+      "pooled_water": 0.1
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5316742,
+     -34.4468865
+    ]
+   },
+   "properties": {
+    "id": "de49d4ad-e476-4ead-a5c4-9abe64936243",
+    "creado": "2026-11-18T12:14:43.144175+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4867,
+     "y": 0.3328
+    },
+    "tags": [
+     "missing_tactile_warning",
+     "not_level_with_street",
+     "pooled_water",
+     "steep"
+    ],
+    "precision_m": 4.962,
+    "notas": "en el pie de la rampa hay una canaleta que permite el paso del agua pero es peligroso para las ruedas",
+    "foto": "datos/fotos/800/de49d4ad-e476-4ead-a5c4-9abe64936243.webp",
+    "foto_ancho": 800,
+    "foto_alto": 600,
+    "mini": "datos/fotos/240/de49d4ad-e476-4ead-a5c4-9abe64936243.webp",
+    "prediccion": {
+     "presencia": 0.995,
+     "tags": {
+      "missing_tactile_warning": 0.973,
+      "points_into_traffic": 0.07,
+      "narrow": 0.571,
+      "surface_problem": 0.164,
+      "not_enough_landing_space": 0.064,
+      "not_level_with_street": 0.81,
+      "pooled_water": 0.475
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5357779,
+     -34.4453687
+    ]
+   },
+   "properties": {
+    "id": "f2ab9313-667e-4a89-b008-f215a62aaf7e",
+    "creado": "2026-11-18T22:39:54.942029+00:00",
+    "presencia": false,
+    "punto": null,
+    "tags": [],
+    "precision_m": 7.835,
+    "notas": null,
+    "foto": "datos/fotos/800/f2ab9313-667e-4a89-b008-f215a62aaf7e.webp",
+    "foto_ancho": 800,
+    "foto_alto": 450,
+    "mini": "datos/fotos/240/f2ab9313-667e-4a89-b008-f215a62aaf7e.webp",
+    "prediccion": {
+     "presencia": 0.628,
+     "tags": {
+      "missing_tactile_warning": 0.993,
+      "points_into_traffic": 0.059,
+      "narrow": 0.679,
+      "surface_problem": 0.896,
+      "not_enough_landing_space": 0.235,
+      "not_level_with_street": 0.822,
+      "pooled_water": 0.929
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5387748,
+     -34.4448593
+    ]
+   },
+   "properties": {
+    "id": "6507b0db-00d3-42ec-9260-320637602803",
+    "creado": "2026-11-18T22:45:31.70723+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4573,
+     "y": 0.4872
+    },
+    "tags": [
+     "missing_tactile_warning",
+     "not_level_with_street",
+     "steep"
+    ],
+    "precision_m": 7.946,
+    "notas": "Está en mal estado la superficie que continúa",
+    "foto": "datos/fotos/800/6507b0db-00d3-42ec-9260-320637602803.webp",
+    "foto_ancho": 800,
+    "foto_alto": 450,
+    "mini": "datos/fotos/240/6507b0db-00d3-42ec-9260-320637602803.webp",
+    "prediccion": {
+     "presencia": 0.999,
+     "tags": {
+      "missing_tactile_warning": 0.665,
+      "points_into_traffic": 0.574,
+      "narrow": 0.613,
+      "surface_problem": 0.475,
+      "not_enough_landing_space": 0.156,
+      "not_level_with_street": 0.825,
+      "pooled_water": 0.29
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5484601,
+     -34.4486562
+    ]
+   },
+   "properties": {
+    "id": "132a47f7-32d4-4f39-a7cb-3a8d0ee24613",
+    "creado": "2026-11-19T23:03:57.869758+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4493,
+     "y": 0.4663
+    },
+    "tags": [
+     "not_level_with_street",
+     "steep",
+     "tactile_warning"
+    ],
+    "precision_m": 7.753,
+    "notas": null,
+    "foto": "datos/fotos/800/132a47f7-32d4-4f39-a7cb-3a8d0ee24613.webp",
+    "foto_ancho": 800,
+    "foto_alto": 450,
+    "mini": "datos/fotos/240/132a47f7-32d4-4f39-a7cb-3a8d0ee24613.webp",
+    "prediccion": {
+     "presencia": 0.91,
+     "tags": {
+      "missing_tactile_warning": 0.919,
+      "points_into_traffic": 0.508,
+      "narrow": 0.06,
+      "surface_problem": 0.017,
+      "not_enough_landing_space": 0.062,
+      "not_level_with_street": 0.541,
+      "pooled_water": 0.023
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5484305,
+     -34.4486613
+    ]
+   },
+   "properties": {
+    "id": "5eaf3b7a-c08b-4a38-afac-4876958187c6",
+    "creado": "2026-11-19T23:05:02.716737+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4466,
+     "y": 0.4853
+    },
+    "tags": [
+     "not_level_with_street",
+     "tactile_warning"
+    ],
+    "precision_m": 6.812,
+    "notas": null,
+    "foto": "datos/fotos/800/5eaf3b7a-c08b-4a38-afac-4876958187c6.webp",
+    "foto_ancho": 800,
+    "foto_alto": 450,
+    "mini": "datos/fotos/240/5eaf3b7a-c08b-4a38-afac-4876958187c6.webp",
+    "prediccion": {
+     "presencia": 0.492,
+     "tags": {
+      "missing_tactile_warning": 0.108,
+      "points_into_traffic": 0.195,
+      "narrow": 0.238,
+      "surface_problem": 0.347,
+      "not_enough_landing_space": 0.106,
+      "not_level_with_street": 0.43,
+      "pooled_water": 0.224
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5484966,
+     -34.4487339
+    ]
+   },
+   "properties": {
+    "id": "421732b5-4a22-4c27-9f99-e07b25c4b420",
+    "creado": "2026-11-19T23:06:13.790443+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4145,
+     "y": 0.528
+    },
+    "tags": [
+     "not_level_with_street",
+     "tactile_warning"
+    ],
+    "precision_m": 6.735,
+    "notas": null,
+    "foto": "datos/fotos/800/421732b5-4a22-4c27-9f99-e07b25c4b420.webp",
+    "foto_ancho": 800,
+    "foto_alto": 450,
+    "mini": "datos/fotos/240/421732b5-4a22-4c27-9f99-e07b25c4b420.webp",
+    "prediccion": {
+     "presencia": 0.756,
+     "tags": {
+      "missing_tactile_warning": 0.89,
+      "points_into_traffic": 0.437,
+      "narrow": 0.634,
+      "surface_problem": 0.224,
+      "not_enough_landing_space": 0.077,
+      "not_level_with_street": 0.694,
+      "pooled_water": 0.052
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5406252,
+     -34.4556339
+    ]
+   },
+   "properties": {
+    "id": "256df38e-25bd-4483-8be4-b049885f1ebf",
+    "creado": "2026-12-11T18:54:17.723407+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4724,
+     "y": 0.47
+    },
+    "tags": [],
+    "precision_m": 8.512,
+    "notas": null,
+    "foto": "datos/fotos/800/256df38e-25bd-4483-8be4-b049885f1ebf.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/256df38e-25bd-4483-8be4-b049885f1ebf.webp",
+    "prediccion": {
+     "presencia": 0.858,
+     "tags": {
+      "missing_tactile_warning": 0.972,
+      "points_into_traffic": 0.212,
+      "narrow": 0.521,
+      "surface_problem": 0.686,
+      "not_enough_landing_space": 0.036,
+      "not_level_with_street": 0.722,
+      "pooled_water": 0.6
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5403396,
+     -34.4549759
+    ]
+   },
+   "properties": {
+    "id": "86a55aa2-365f-463c-bc87-4de88b78fbd7",
+    "creado": "2026-12-11T18:56:03.448931+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4878,
+     "y": 0.4609
+    },
+    "tags": [
+     "not_level_with_street"
+    ],
+    "precision_m": 7.799,
+    "notas": null,
+    "foto": "datos/fotos/800/86a55aa2-365f-463c-bc87-4de88b78fbd7.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/86a55aa2-365f-463c-bc87-4de88b78fbd7.webp",
+    "prediccion": {
+     "presencia": 0.78,
+     "tags": {
+      "missing_tactile_warning": 0.918,
+      "points_into_traffic": 0.041,
+      "narrow": 0.65,
+      "surface_problem": 0.203,
+      "not_enough_landing_space": 0.401,
+      "not_level_with_street": 0.773,
+      "pooled_water": 0.234
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.540339,
+     -34.4549717
+    ]
+   },
+   "properties": {
+    "id": "993dbb00-5b1e-4b7f-b02a-e211e3f39d0d",
+    "creado": "2026-12-11T18:56:47.986488+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4694,
+     "y": 0.4247
+    },
+    "tags": [
+     "not_level_with_street"
+    ],
+    "precision_m": 7.827,
+    "notas": null,
+    "foto": "datos/fotos/800/993dbb00-5b1e-4b7f-b02a-e211e3f39d0d.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/993dbb00-5b1e-4b7f-b02a-e211e3f39d0d.webp",
+    "prediccion": {
+     "presencia": 0.958,
+     "tags": {
+      "missing_tactile_warning": 0.831,
+      "points_into_traffic": 0.688,
+      "narrow": 0.194,
+      "surface_problem": 0.214,
+      "not_enough_landing_space": 0.178,
+      "not_level_with_street": 0.809,
+      "pooled_water": 0.088
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.540373,
+     -34.4549435
+    ]
+   },
+   "properties": {
+    "id": "3f4ca935-bc6a-4cab-9cfc-8abf02986493",
+    "creado": "2026-12-11T18:57:12.202382+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4602,
+     "y": 0.4227
+    },
+    "tags": [
+     "not_level_with_street"
+    ],
+    "precision_m": 7.205,
+    "notas": null,
+    "foto": "datos/fotos/800/3f4ca935-bc6a-4cab-9cfc-8abf02986493.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/3f4ca935-bc6a-4cab-9cfc-8abf02986493.webp",
+    "prediccion": {
+     "presencia": 0.978,
+     "tags": {
+      "missing_tactile_warning": 0.979,
+      "points_into_traffic": 0.36,
+      "narrow": 0.423,
+      "surface_problem": 0.288,
+      "not_enough_landing_space": 0.124,
+      "not_level_with_street": 0.863,
+      "pooled_water": 0.162
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.540334,
+     -34.4549529
+    ]
+   },
+   "properties": {
+    "id": "1c81a9e4-1d30-47fb-a49c-28858019219a",
+    "creado": "2026-12-11T18:57:54.885806+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4234,
+     "y": 0.4404
+    },
+    "tags": [
+     "not_level_with_street"
+    ],
+    "precision_m": 6.878,
+    "notas": null,
+    "foto": "datos/fotos/800/1c81a9e4-1d30-47fb-a49c-28858019219a.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/1c81a9e4-1d30-47fb-a49c-28858019219a.webp",
+    "prediccion": {
+     "presencia": 0.466,
+     "tags": {
+      "missing_tactile_warning": 0.977,
+      "points_into_traffic": 0.081,
+      "narrow": 0.507,
+      "surface_problem": 0.206,
+      "not_enough_landing_space": 0.067,
+      "not_level_with_street": 0.666,
+      "pooled_water": 0.224
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5403256,
+     -34.4548947
+    ]
+   },
+   "properties": {
+    "id": "2f31c6a6-66df-4806-b8e9-413b6b9ee2cb",
+    "creado": "2026-12-11T18:58:28.212372+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4265,
+     "y": 0.4391
+    },
+    "tags": [
+     "not_level_with_street"
+    ],
+    "precision_m": 7.525,
+    "notas": null,
+    "foto": "datos/fotos/800/2f31c6a6-66df-4806-b8e9-413b6b9ee2cb.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/2f31c6a6-66df-4806-b8e9-413b6b9ee2cb.webp",
+    "prediccion": {
+     "presencia": 0.891,
+     "tags": {
+      "missing_tactile_warning": 0.96,
+      "points_into_traffic": 0.089,
+      "narrow": 0.612,
+      "surface_problem": 0.246,
+      "not_enough_landing_space": 0.194,
+      "not_level_with_street": 0.73,
+      "pooled_water": 0.154
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5401245,
+     -34.4543075
+    ]
+   },
+   "properties": {
+    "id": "306131d2-e268-425e-92a8-9ccf6e4acc5b",
+    "creado": "2026-12-11T18:59:52.423202+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4755,
+     "y": 0.4661
+    },
+    "tags": [
+     "not_level_with_street"
+    ],
+    "precision_m": 7.247,
+    "notas": null,
+    "foto": "datos/fotos/800/306131d2-e268-425e-92a8-9ccf6e4acc5b.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/306131d2-e268-425e-92a8-9ccf6e4acc5b.webp",
+    "prediccion": {
+     "presencia": 0.928,
+     "tags": {
+      "missing_tactile_warning": 0.99,
+      "points_into_traffic": 0.567,
+      "narrow": 0.182,
+      "surface_problem": 0.311,
+      "not_enough_landing_space": 0.165,
+      "not_level_with_street": 0.798,
+      "pooled_water": 0.324
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.540146,
+     -34.4543332
+    ]
+   },
+   "properties": {
+    "id": "a99b7a82-49c4-4420-8635-3b77bd41c6b7",
+    "creado": "2026-12-11T19:00:39.184558+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4939,
+     "y": 0.4885
+    },
+    "tags": [
+     "not_level_with_street",
+     "pooled_water"
+    ],
+    "precision_m": 6.348,
+    "notas": null,
+    "foto": "datos/fotos/800/a99b7a82-49c4-4420-8635-3b77bd41c6b7.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/a99b7a82-49c4-4420-8635-3b77bd41c6b7.webp",
+    "prediccion": {
+     "presencia": 0.891,
+     "tags": {
+      "missing_tactile_warning": 0.942,
+      "points_into_traffic": 0.465,
+      "narrow": 0.256,
+      "surface_problem": 0.747,
+      "not_enough_landing_space": 0.041,
+      "not_level_with_street": 0.806,
+      "pooled_water": 0.815
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "surface_problem",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5399135,
+     -34.4541195
+    ]
+   },
+   "properties": {
+    "id": "722fd07d-b167-4279-8c6f-86fc91507fb9",
+    "creado": "2026-12-11T19:02:04.191357+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.304,
+     "y": 0.4204
+    },
+    "tags": [
+     "not_level_with_street"
+    ],
+    "precision_m": 6.077,
+    "notas": null,
+    "foto": "datos/fotos/800/722fd07d-b167-4279-8c6f-86fc91507fb9.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/722fd07d-b167-4279-8c6f-86fc91507fb9.webp",
+    "prediccion": {
+     "presencia": 0.843,
+     "tags": {
+      "missing_tactile_warning": 0.963,
+      "points_into_traffic": 0.654,
+      "narrow": 0.378,
+      "surface_problem": 0.148,
+      "not_enough_landing_space": 0.118,
+      "not_level_with_street": 0.656,
+      "pooled_water": 0.046
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5399095,
+     -34.4541132
+    ]
+   },
+   "properties": {
+    "id": "d54e8ef3-9d9e-4460-8565-066c0bdb3915",
+    "creado": "2026-12-11T19:02:48.49972+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.2458,
+     "y": 0.4716
+    },
+    "tags": [
+     "not_level_with_street"
+    ],
+    "precision_m": 7.192,
+    "notas": null,
+    "foto": "datos/fotos/800/d54e8ef3-9d9e-4460-8565-066c0bdb3915.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/d54e8ef3-9d9e-4460-8565-066c0bdb3915.webp",
+    "prediccion": {
+     "presencia": 0.605,
+     "tags": {
+      "missing_tactile_warning": 0.967,
+      "points_into_traffic": 0.624,
+      "narrow": 0.409,
+      "surface_problem": 0.438,
+      "not_enough_landing_space": 0.391,
+      "not_level_with_street": 0.593,
+      "pooled_water": 0.111
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5399312,
+     -34.4540759
+    ]
+   },
+   "properties": {
+    "id": "b5174930-8c63-430b-bd68-b37469996d4f",
+    "creado": "2026-12-11T19:03:22.651756+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.696,
+     "y": 0.4764
+    },
+    "tags": [
+     "not_level_with_street"
+    ],
+    "precision_m": 7.629,
+    "notas": null,
+    "foto": "datos/fotos/800/b5174930-8c63-430b-bd68-b37469996d4f.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/b5174930-8c63-430b-bd68-b37469996d4f.webp",
+    "prediccion": {
+     "presencia": 0.921,
+     "tags": {
+      "missing_tactile_warning": 0.986,
+      "points_into_traffic": 0.606,
+      "narrow": 0.563,
+      "surface_problem": 0.298,
+      "not_enough_landing_space": 0.213,
+      "not_level_with_street": 0.578,
+      "pooled_water": 0.088
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5399544,
+     -34.4540582
+    ]
+   },
+   "properties": {
+    "id": "4d5f7272-b2d8-4148-8598-b76c679a806c",
+    "creado": "2026-12-11T19:03:48.539829+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.3898,
+     "y": 0.4268
+    },
+    "tags": [
+     "not_level_with_street"
+    ],
+    "precision_m": 7.948,
+    "notas": null,
+    "foto": "datos/fotos/800/4d5f7272-b2d8-4148-8598-b76c679a806c.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/4d5f7272-b2d8-4148-8598-b76c679a806c.webp",
+    "prediccion": {
+     "presencia": 0.979,
+     "tags": {
+      "missing_tactile_warning": 0.899,
+      "points_into_traffic": 0.401,
+      "narrow": 0.485,
+      "surface_problem": 0.289,
+      "not_enough_landing_space": 0.351,
+      "not_level_with_street": 0.776,
+      "pooled_water": 0.696
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5398013,
+     -34.4540659
+    ]
+   },
+   "properties": {
+    "id": "d33a2e55-150f-4d11-97db-133249d0c2ef",
+    "creado": "2026-12-11T19:04:24.572573+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.3224,
+     "y": 0.4747
+    },
+    "tags": [
+     "not_level_with_street"
+    ],
+    "precision_m": 7.908,
+    "notas": null,
+    "foto": "datos/fotos/800/d33a2e55-150f-4d11-97db-133249d0c2ef.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/d33a2e55-150f-4d11-97db-133249d0c2ef.webp",
+    "prediccion": {
+     "presencia": 0.945,
+     "tags": {
+      "missing_tactile_warning": 0.808,
+      "points_into_traffic": 0.595,
+      "narrow": 0.515,
+      "surface_problem": 0.65,
+      "not_enough_landing_space": 0.361,
+      "not_level_with_street": 0.728,
+      "pooled_water": 0.189
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5398281,
+     -34.4540204
+    ]
+   },
+   "properties": {
+    "id": "a9df2371-c4d5-47dd-805e-794d1cc6bb13",
+    "creado": "2026-12-11T19:05:00.738743+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.3591,
+     "y": 0.4319
+    },
+    "tags": [
+     "not_level_with_street"
+    ],
+    "precision_m": 7.569,
+    "notas": null,
+    "foto": "datos/fotos/800/a9df2371-c4d5-47dd-805e-794d1cc6bb13.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/a9df2371-c4d5-47dd-805e-794d1cc6bb13.webp",
+    "prediccion": {
+     "presencia": 0.976,
+     "tags": {
+      "missing_tactile_warning": 0.939,
+      "points_into_traffic": 0.651,
+      "narrow": 0.336,
+      "surface_problem": 0.319,
+      "not_enough_landing_space": 0.334,
+      "not_level_with_street": 0.808,
+      "pooled_water": 0.389
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5391362,
+     -34.4528592
+    ]
+   },
+   "properties": {
+    "id": "9c7f4886-ca9d-49c0-a41f-2dd933c262a3",
+    "creado": "2026-12-11T19:07:00.665377+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.3867,
+     "y": 0.486
+    },
+    "tags": [
+     "not_level_with_street"
+    ],
+    "precision_m": 6.029,
+    "notas": null,
+    "foto": "datos/fotos/800/9c7f4886-ca9d-49c0-a41f-2dd933c262a3.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/9c7f4886-ca9d-49c0-a41f-2dd933c262a3.webp",
+    "prediccion": {
+     "presencia": 0.892,
+     "tags": {
+      "missing_tactile_warning": 0.99,
+      "points_into_traffic": 0.297,
+      "narrow": 0.486,
+      "surface_problem": 0.128,
+      "not_enough_landing_space": 0.268,
+      "not_level_with_street": 0.582,
+      "pooled_water": 0.086
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5393321,
+     -34.4528838
+    ]
+   },
+   "properties": {
+    "id": "25f1ff74-5056-470e-8514-071a71de1586",
+    "creado": "2026-12-11T19:07:26.513226+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.3622,
+     "y": 0.4527
+    },
+    "tags": [
+     "not_level_with_street"
+    ],
+    "precision_m": 7.02,
+    "notas": null,
+    "foto": "datos/fotos/800/25f1ff74-5056-470e-8514-071a71de1586.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/25f1ff74-5056-470e-8514-071a71de1586.webp",
+    "prediccion": {
+     "presencia": 0.973,
+     "tags": {
+      "missing_tactile_warning": 0.995,
+      "points_into_traffic": 0.436,
+      "narrow": 0.343,
+      "surface_problem": 0.134,
+      "not_enough_landing_space": 0.092,
+      "not_level_with_street": 0.671,
+      "pooled_water": 0.06
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5389649,
+     -34.4527941
+    ]
+   },
+   "properties": {
+    "id": "3cf7a672-f114-4601-835b-19b129694e42",
+    "creado": "2026-12-11T19:08:16.277088+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.304,
+     "y": 0.4484
+    },
+    "tags": [
+     "not_level_with_street"
+    ],
+    "precision_m": 7.95,
+    "notas": null,
+    "foto": "datos/fotos/800/3cf7a672-f114-4601-835b-19b129694e42.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/3cf7a672-f114-4601-835b-19b129694e42.webp",
+    "prediccion": {
+     "presencia": 0.897,
+     "tags": {
+      "missing_tactile_warning": 0.706,
+      "points_into_traffic": 0.03,
+      "narrow": 0.071,
+      "surface_problem": 0.138,
+      "not_enough_landing_space": 0.026,
+      "not_level_with_street": 0.679,
+      "pooled_water": 0.047
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5389823,
+     -34.4527304
+    ]
+   },
+   "properties": {
+    "id": "86809f1c-7373-4c8b-b1a4-4bc5fed4b98a",
+    "creado": "2026-12-11T19:08:54.830759+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.399,
+     "y": 0.4885
+    },
+    "tags": [],
+    "precision_m": 7.925,
+    "notas": null,
+    "foto": "datos/fotos/800/86809f1c-7373-4c8b-b1a4-4bc5fed4b98a.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/86809f1c-7373-4c8b-b1a4-4bc5fed4b98a.webp",
+    "prediccion": {
+     "presencia": 0.956,
+     "tags": {
+      "missing_tactile_warning": 0.944,
+      "points_into_traffic": 0.076,
+      "narrow": 0.532,
+      "surface_problem": 0.16,
+      "not_enough_landing_space": 0.043,
+      "not_level_with_street": 0.631,
+      "pooled_water": 0.097
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.538977,
+     -34.4527171
+    ]
+   },
+   "properties": {
+    "id": "d3cbc5c6-802a-4aa3-9e4a-4fc5bd534a25",
+    "creado": "2026-12-11T19:09:13.076517+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.5245,
+     "y": 0.4385
+    },
+    "tags": [],
+    "precision_m": 6.499,
+    "notas": null,
+    "foto": "datos/fotos/800/d3cbc5c6-802a-4aa3-9e4a-4fc5bd534a25.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/d3cbc5c6-802a-4aa3-9e4a-4fc5bd534a25.webp",
+    "prediccion": {
+     "presencia": 0.901,
+     "tags": {
+      "missing_tactile_warning": 0.913,
+      "points_into_traffic": 0.201,
+      "narrow": 0.368,
+      "surface_problem": 0.813,
+      "not_enough_landing_space": 0.042,
+      "not_level_with_street": 0.77,
+      "pooled_water": 0.143
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5381005,
+     -34.4521675
+    ]
+   },
+   "properties": {
+    "id": "1e99eeaf-7a1d-46ab-a117-dffeb8df4542",
+    "creado": "2026-12-11T19:11:02.308176+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4541,
+     "y": 0.4488
+    },
+    "tags": [],
+    "precision_m": 7.225,
+    "notas": null,
+    "foto": "datos/fotos/800/1e99eeaf-7a1d-46ab-a117-dffeb8df4542.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/1e99eeaf-7a1d-46ab-a117-dffeb8df4542.webp",
+    "prediccion": {
+     "presencia": 0.993,
+     "tags": {
+      "missing_tactile_warning": 0.904,
+      "points_into_traffic": 0.751,
+      "narrow": 0.172,
+      "surface_problem": 0.384,
+      "not_enough_landing_space": 0.116,
+      "not_level_with_street": 0.733,
+      "pooled_water": 0.125
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5381132,
+     -34.4521714
+    ]
+   },
+   "properties": {
+    "id": "5f808f11-812a-4ba8-ac73-ebe694d65a53",
+    "creado": "2026-12-11T19:11:25.819593+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.3163,
+     "y": 0.4643
+    },
+    "tags": [],
+    "precision_m": 7.687,
+    "notas": null,
+    "foto": "datos/fotos/800/5f808f11-812a-4ba8-ac73-ebe694d65a53.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/5f808f11-812a-4ba8-ac73-ebe694d65a53.webp",
+    "prediccion": {
+     "presencia": 0.976,
+     "tags": {
+      "missing_tactile_warning": 0.866,
+      "points_into_traffic": 0.382,
+      "narrow": 0.346,
+      "surface_problem": 0.82,
+      "not_enough_landing_space": 0.059,
+      "not_level_with_street": 0.818,
+      "pooled_water": 0.518
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5356516,
+     -34.4510938
+    ]
+   },
+   "properties": {
+    "id": "4fbdb2f1-2e94-4570-b4c7-6324c65fc3ed",
+    "creado": "2026-12-11T19:16:30.291939+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.3224,
+     "y": 0.3936
+    },
+    "tags": [
+     "missing_tactile_warning"
+    ],
+    "precision_m": 7.107,
+    "notas": null,
+    "foto": "datos/fotos/800/4fbdb2f1-2e94-4570-b4c7-6324c65fc3ed.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/4fbdb2f1-2e94-4570-b4c7-6324c65fc3ed.webp",
+    "prediccion": {
+     "presencia": 0.997,
+     "tags": {
+      "missing_tactile_warning": 0.967,
+      "points_into_traffic": 0.702,
+      "narrow": 0.495,
+      "surface_problem": 0.833,
+      "not_enough_landing_space": 0.043,
+      "not_level_with_street": 0.835,
+      "pooled_water": 0.373
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5355592,
+     -34.4511286
+    ]
+   },
+   "properties": {
+    "id": "e27a9188-bad2-4527-b31e-652f175ae311",
+    "creado": "2026-12-11T19:17:04.217964+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.3836,
+     "y": 0.3867
+    },
+    "tags": [
+     "missing_tactile_warning",
+     "pooled_water"
+    ],
+    "precision_m": 6.032,
+    "notas": null,
+    "foto": "datos/fotos/800/e27a9188-bad2-4527-b31e-652f175ae311.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/e27a9188-bad2-4527-b31e-652f175ae311.webp",
+    "prediccion": {
+     "presencia": 0.175,
+     "tags": {
+      "missing_tactile_warning": 0.954,
+      "points_into_traffic": 0.009,
+      "narrow": 0.671,
+      "surface_problem": 0.827,
+      "not_enough_landing_space": 0.325,
+      "not_level_with_street": 0.745,
+      "pooled_water": 0.837
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5337829,
+     -34.4502757
+    ]
+   },
+   "properties": {
+    "id": "da4d313f-8894-4460-a859-bb8fd42f85ee",
+    "creado": "2026-12-11T19:23:41.45694+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.5551,
+     "y": 0.4512
+    },
+    "tags": [
+     "missing_tactile_warning",
+     "not_level_with_street"
+    ],
+    "precision_m": 4.409,
+    "notas": null,
+    "foto": "datos/fotos/800/da4d313f-8894-4460-a859-bb8fd42f85ee.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/da4d313f-8894-4460-a859-bb8fd42f85ee.webp",
+    "prediccion": {
+     "presencia": 0.218,
+     "tags": {
+      "missing_tactile_warning": 0.987,
+      "points_into_traffic": 0.207,
+      "narrow": 0.587,
+      "surface_problem": 0.811,
+      "not_enough_landing_space": 0.095,
+      "not_level_with_street": 0.747,
+      "pooled_water": 0.597
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5335188,
+     -34.4499827
+    ]
+   },
+   "properties": {
+    "id": "26bad688-c334-4ade-811c-619808884ccc",
+    "creado": "2026-12-11T19:24:34.247963+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4173,
+     "y": 0.4212
+    },
+    "tags": [],
+    "precision_m": 5.646,
+    "notas": null,
+    "foto": "datos/fotos/800/26bad688-c334-4ade-811c-619808884ccc.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/26bad688-c334-4ade-811c-619808884ccc.webp",
+    "prediccion": {
+     "presencia": 0.999,
+     "tags": {
+      "missing_tactile_warning": 0.881,
+      "points_into_traffic": 0.664,
+      "narrow": 0.245,
+      "surface_problem": 0.31,
+      "not_enough_landing_space": 0.071,
+      "not_level_with_street": 0.785,
+      "pooled_water": 0.205
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5334348,
+     -34.4499338
+    ]
+   },
+   "properties": {
+    "id": "434d96a6-3477-494b-9193-cc34fbae8a11",
+    "creado": "2026-12-11T19:25:05.758629+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4173,
+     "y": 0.4151
+    },
+    "tags": [],
+    "precision_m": 5.773,
+    "notas": null,
+    "foto": "datos/fotos/800/434d96a6-3477-494b-9193-cc34fbae8a11.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/434d96a6-3477-494b-9193-cc34fbae8a11.webp",
+    "prediccion": {
+     "presencia": 0.986,
+     "tags": {
+      "missing_tactile_warning": 0.85,
+      "points_into_traffic": 0.142,
+      "narrow": 0.22,
+      "surface_problem": 0.308,
+      "not_enough_landing_space": 0.011,
+      "not_level_with_street": 0.784,
+      "pooled_water": 0.128
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5334096,
+     -34.4499243
+    ]
+   },
+   "properties": {
+    "id": "f3ad8506-32a2-459b-8bd7-57f0a22bea82",
+    "creado": "2026-12-11T19:26:01.306025+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.5031,
+     "y": 0.4506
+    },
+    "tags": [],
+    "precision_m": 7.168,
+    "notas": null,
+    "foto": "datos/fotos/800/f3ad8506-32a2-459b-8bd7-57f0a22bea82.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/f3ad8506-32a2-459b-8bd7-57f0a22bea82.webp",
+    "prediccion": {
+     "presencia": 0.984,
+     "tags": {
+      "missing_tactile_warning": 0.98,
+      "points_into_traffic": 0.025,
+      "narrow": 0.611,
+      "surface_problem": 0.074,
+      "not_enough_landing_space": 0.175,
+      "not_level_with_street": 0.539,
+      "pooled_water": 0.087
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5334491,
+     -34.4499364
+    ]
+   },
+   "properties": {
+    "id": "ad414ac4-6456-4e2b-8b62-d70702dbbdd9",
+    "creado": "2026-12-11T19:26:34.083107+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.5398,
+     "y": 0.4298
+    },
+    "tags": [],
+    "precision_m": 7.211,
+    "notas": null,
+    "foto": "datos/fotos/800/ad414ac4-6456-4e2b-8b62-d70702dbbdd9.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/ad414ac4-6456-4e2b-8b62-d70702dbbdd9.webp",
+    "prediccion": {
+     "presencia": 0.995,
+     "tags": {
+      "missing_tactile_warning": 0.434,
+      "points_into_traffic": 0.206,
+      "narrow": 0.144,
+      "surface_problem": 0.053,
+      "not_enough_landing_space": 0.09,
+      "not_level_with_street": 0.643,
+      "pooled_water": 0.306
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5339395,
+     -34.4495015
+    ]
+   },
+   "properties": {
+    "id": "0ca9fd53-e77e-4613-b595-c8c95d7e837e",
+    "creado": "2026-12-11T19:28:04.735185+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4479,
+     "y": 0.435
+    },
+    "tags": [],
+    "precision_m": 7.735,
+    "notas": null,
+    "foto": "datos/fotos/800/0ca9fd53-e77e-4613-b595-c8c95d7e837e.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/0ca9fd53-e77e-4613-b595-c8c95d7e837e.webp",
+    "prediccion": {
+     "presencia": 0.998,
+     "tags": {
+      "missing_tactile_warning": 0.803,
+      "points_into_traffic": 0.252,
+      "narrow": 0.228,
+      "surface_problem": 0.108,
+      "not_enough_landing_space": 0.035,
+      "not_level_with_street": 0.713,
+      "pooled_water": 0.116
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5339689,
+     -34.4495107
+    ]
+   },
+   "properties": {
+    "id": "ff71b9b2-fcbd-4a6b-8d60-775ce7489c5a",
+    "creado": "2026-12-11T19:28:43.243101+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.255,
+     "y": 0.4747
+    },
+    "tags": [
+     "not_level_with_street"
+    ],
+    "precision_m": 6.981,
+    "notas": null,
+    "foto": "datos/fotos/800/ff71b9b2-fcbd-4a6b-8d60-775ce7489c5a.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/ff71b9b2-fcbd-4a6b-8d60-775ce7489c5a.webp",
+    "prediccion": {
+     "presencia": 0.988,
+     "tags": {
+      "missing_tactile_warning": 0.972,
+      "points_into_traffic": 0.068,
+      "narrow": 0.385,
+      "surface_problem": 0.108,
+      "not_enough_landing_space": 0.118,
+      "not_level_with_street": 0.727,
+      "pooled_water": 0.298
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5339796,
+     -34.4495006
+    ]
+   },
+   "properties": {
+    "id": "a7bb6d46-2427-4e54-8f73-bc5c07251bd7",
+    "creado": "2026-12-11T19:29:18.80502+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.3102,
+     "y": 0.4247
+    },
+    "tags": [],
+    "precision_m": 7.51,
+    "notas": null,
+    "foto": "datos/fotos/800/a7bb6d46-2427-4e54-8f73-bc5c07251bd7.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/a7bb6d46-2427-4e54-8f73-bc5c07251bd7.webp",
+    "prediccion": {
+     "presencia": 0.891,
+     "tags": {
+      "missing_tactile_warning": 0.742,
+      "points_into_traffic": 0.195,
+      "narrow": 0.496,
+      "surface_problem": 0.814,
+      "not_enough_landing_space": 0.021,
+      "not_level_with_street": 0.851,
+      "pooled_water": 0.412
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5327847,
+     -34.4474729
+    ]
+   },
+   "properties": {
+    "id": "b510f6f1-5c63-4aa3-b798-c2ea33749b44",
+    "creado": "2026-12-11T19:33:42.858255+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4112,
+     "y": 0.5057
+    },
+    "tags": [
+     "missing_tactile_warning",
+     "pooled_water",
+     "surface_problem"
+    ],
+    "precision_m": 7.217,
+    "notas": null,
+    "foto": "datos/fotos/800/b510f6f1-5c63-4aa3-b798-c2ea33749b44.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/b510f6f1-5c63-4aa3-b798-c2ea33749b44.webp",
+    "prediccion": {
+     "presencia": 0.406,
+     "tags": {
+      "missing_tactile_warning": 0.957,
+      "points_into_traffic": 0.587,
+      "narrow": 0.261,
+      "surface_problem": 0.566,
+      "not_enough_landing_space": 0.667,
+      "not_level_with_street": 0.254,
+      "pooled_water": 0.962
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "surface_problem",
+      "not_enough_landing_space",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5317457,
+     -34.4468923
+    ]
+   },
+   "properties": {
+    "id": "80866e62-0ff9-4fa5-bc9d-febe673de7ea",
+    "creado": "2026-12-11T19:35:51.692451+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.5245,
+     "y": 0.5254
+    },
+    "tags": [
+     "missing_tactile_warning"
+    ],
+    "precision_m": 6.387,
+    "notas": null,
+    "foto": "datos/fotos/800/80866e62-0ff9-4fa5-bc9d-febe673de7ea.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/80866e62-0ff9-4fa5-bc9d-febe673de7ea.webp",
+    "prediccion": {
+     "presencia": 0.61,
+     "tags": {
+      "missing_tactile_warning": 0.999,
+      "points_into_traffic": 0.029,
+      "narrow": 0.45,
+      "surface_problem": 0.815,
+      "not_enough_landing_space": 0.205,
+      "not_level_with_street": 0.876,
+      "pooled_water": 0.569
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5314881,
+     -34.4466846
+    ]
+   },
+   "properties": {
+    "id": "a0d1b2ac-78ff-440a-8e20-5523e5f720f0",
+    "creado": "2026-12-11T19:36:57.041027+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.3867,
+     "y": 0.4592
+    },
+    "tags": [
+     "missing_tactile_warning"
+    ],
+    "precision_m": 6.546,
+    "notas": null,
+    "foto": "datos/fotos/800/a0d1b2ac-78ff-440a-8e20-5523e5f720f0.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/a0d1b2ac-78ff-440a-8e20-5523e5f720f0.webp",
+    "prediccion": {
+     "presencia": 0.99,
+     "tags": {
+      "missing_tactile_warning": 0.939,
+      "points_into_traffic": 0.052,
+      "narrow": 0.465,
+      "surface_problem": 0.066,
+      "not_enough_landing_space": 0.049,
+      "not_level_with_street": 0.478,
+      "pooled_water": 0.078
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5314807,
+     -34.4467049
+    ]
+   },
+   "properties": {
+    "id": "943f4803-312f-4a01-a098-73fba256b884",
+    "creado": "2026-12-11T19:37:56.713206+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.5766,
+     "y": 0.5075
+    },
+    "tags": [
+     "missing_tactile_warning"
+    ],
+    "precision_m": 6.121,
+    "notas": null,
+    "foto": "datos/fotos/800/943f4803-312f-4a01-a098-73fba256b884.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/943f4803-312f-4a01-a098-73fba256b884.webp",
+    "prediccion": {
+     "presencia": 0.977,
+     "tags": {
+      "missing_tactile_warning": 0.996,
+      "points_into_traffic": 0.039,
+      "narrow": 0.546,
+      "surface_problem": 0.266,
+      "not_enough_landing_space": 0.118,
+      "not_level_with_street": 0.806,
+      "pooled_water": 0.365
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5315159,
+     -34.4466361
+    ]
+   },
+   "properties": {
+    "id": "63c76d4b-f516-4a5f-a929-debeef88d104",
+    "creado": "2026-12-11T19:38:21.414864+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4694,
+     "y": 0.3005
+    },
+    "tags": [
+     "missing_tactile_warning"
+    ],
+    "precision_m": 5.129,
+    "notas": null,
+    "foto": "datos/fotos/800/63c76d4b-f516-4a5f-a929-debeef88d104.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/63c76d4b-f516-4a5f-a929-debeef88d104.webp",
+    "prediccion": {
+     "presencia": 0.992,
+     "tags": {
+      "missing_tactile_warning": 0.988,
+      "points_into_traffic": 0.139,
+      "narrow": 0.29,
+      "surface_problem": 0.111,
+      "not_enough_landing_space": 0.038,
+      "not_level_with_street": 0.564,
+      "pooled_water": 0.081
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5315003,
+     -34.4466444
+    ]
+   },
+   "properties": {
+    "id": "66a1612d-09ef-4dae-b8b8-1de113661f2a",
+    "creado": "2026-12-11T19:38:50.720177+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4449,
+     "y": 0.4253
+    },
+    "tags": [
+     "missing_tactile_warning"
+    ],
+    "precision_m": 7.666,
+    "notas": null,
+    "foto": "datos/fotos/800/66a1612d-09ef-4dae-b8b8-1de113661f2a.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/66a1612d-09ef-4dae-b8b8-1de113661f2a.webp",
+    "prediccion": {
+     "presencia": 0.959,
+     "tags": {
+      "missing_tactile_warning": 0.995,
+      "points_into_traffic": 0.214,
+      "narrow": 0.655,
+      "surface_problem": 0.454,
+      "not_enough_landing_space": 0.152,
+      "not_level_with_street": 0.699,
+      "pooled_water": 0.205
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5315105,
+     -34.4466117
+    ]
+   },
+   "properties": {
+    "id": "028f5e34-8651-4443-a5e9-2c30dc5a9844",
+    "creado": "2026-12-11T19:39:11.216223+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.3683,
+     "y": 0.4299
+    },
+    "tags": [
+     "missing_tactile_warning"
+    ],
+    "precision_m": 7.304,
+    "notas": null,
+    "foto": "datos/fotos/800/028f5e34-8651-4443-a5e9-2c30dc5a9844.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/028f5e34-8651-4443-a5e9-2c30dc5a9844.webp",
+    "prediccion": {
+     "presencia": 0.992,
+     "tags": {
+      "missing_tactile_warning": 0.97,
+      "points_into_traffic": 0.076,
+      "narrow": 0.37,
+      "surface_problem": 0.075,
+      "not_enough_landing_space": 0.03,
+      "not_level_with_street": 0.57,
+      "pooled_water": 0.086
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5340706,
+     -34.4497575
+    ]
+   },
+   "properties": {
+    "id": "92a68a74-9970-4892-946c-536fc182cd0a",
+    "creado": "2026-12-11T19:45:54.141739+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.2826,
+     "y": 0.4843
+    },
+    "tags": [],
+    "precision_m": 7.85,
+    "notas": null,
+    "foto": "datos/fotos/800/92a68a74-9970-4892-946c-536fc182cd0a.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/92a68a74-9970-4892-946c-536fc182cd0a.webp",
+    "prediccion": {
+     "presencia": 0.991,
+     "tags": {
+      "missing_tactile_warning": 0.956,
+      "points_into_traffic": 0.037,
+      "narrow": 0.508,
+      "surface_problem": 0.078,
+      "not_enough_landing_space": 0.086,
+      "not_level_with_street": 0.504,
+      "pooled_water": 0.081
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5343911,
+     -34.4495235
+    ]
+   },
+   "properties": {
+    "id": "5a7d9a43-e675-45fe-82bc-4ea131df49e1",
+    "creado": "2026-12-11T19:46:31.533817+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.3836,
+     "y": 0.4333
+    },
+    "tags": [],
+    "precision_m": 5.822,
+    "notas": null,
+    "foto": "datos/fotos/800/5a7d9a43-e675-45fe-82bc-4ea131df49e1.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/5a7d9a43-e675-45fe-82bc-4ea131df49e1.webp",
+    "prediccion": {
+     "presencia": 0.992,
+     "tags": {
+      "missing_tactile_warning": 0.639,
+      "points_into_traffic": 0.11,
+      "narrow": 0.274,
+      "surface_problem": 0.117,
+      "not_enough_landing_space": 0.043,
+      "not_level_with_street": 0.714,
+      "pooled_water": 0.082
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.534267,
+     -34.4495718
+    ]
+   },
+   "properties": {
+    "id": "f990d2b7-f367-4539-896e-fa548cb25aff",
+    "creado": "2026-12-11T19:46:54.496635+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.3438,
+     "y": 0.4919
+    },
+    "tags": [],
+    "precision_m": 6.456,
+    "notas": null,
+    "foto": "datos/fotos/800/f990d2b7-f367-4539-896e-fa548cb25aff.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/f990d2b7-f367-4539-896e-fa548cb25aff.webp",
+    "prediccion": {
+     "presencia": 0.996,
+     "tags": {
+      "missing_tactile_warning": 0.958,
+      "points_into_traffic": 0.574,
+      "narrow": 0.275,
+      "surface_problem": 0.666,
+      "not_enough_landing_space": 0.234,
+      "not_level_with_street": 0.745,
+      "pooled_water": 0.338
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5342055,
+     -34.449485
+    ]
+   },
+   "properties": {
+    "id": "450396eb-1233-487d-abad-09c3ae7586b7",
+    "creado": "2026-12-11T19:47:36.469097+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4724,
+     "y": 0.4323
+    },
+    "tags": [
+     "pooled_water"
+    ],
+    "precision_m": 7.583,
+    "notas": null,
+    "foto": "datos/fotos/800/450396eb-1233-487d-abad-09c3ae7586b7.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/450396eb-1233-487d-abad-09c3ae7586b7.webp",
+    "prediccion": {
+     "presencia": 0.934,
+     "tags": {
+      "missing_tactile_warning": 0.969,
+      "points_into_traffic": 0.016,
+      "narrow": 0.588,
+      "surface_problem": 0.694,
+      "not_enough_landing_space": 0.3,
+      "not_level_with_street": 0.645,
+      "pooled_water": 0.791
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5344045,
+     -34.449486
+    ]
+   },
+   "properties": {
+    "id": "3d951b0f-ee20-4343-b9b3-381d0ad0e74d",
+    "creado": "2026-12-11T19:48:38.303979+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4326,
+     "y": 0.4695
+    },
+    "tags": [],
+    "precision_m": 7.7,
+    "notas": null,
+    "foto": "datos/fotos/800/3d951b0f-ee20-4343-b9b3-381d0ad0e74d.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/3d951b0f-ee20-4343-b9b3-381d0ad0e74d.webp",
+    "prediccion": {
+     "presencia": 0.998,
+     "tags": {
+      "missing_tactile_warning": 0.915,
+      "points_into_traffic": 0.181,
+      "narrow": 0.209,
+      "surface_problem": 0.026,
+      "not_enough_landing_space": 0.021,
+      "not_level_with_street": 0.661,
+      "pooled_water": 0.032
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5390467,
+     -34.4529438
+    ]
+   },
+   "properties": {
+    "id": "af7264b5-0a68-4f57-a540-9d3bb8b7d49c",
+    "creado": "2026-12-11T19:57:01.25871+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.3683,
+     "y": 0.4385
+    },
+    "tags": [
+     "not_level_with_street"
+    ],
+    "precision_m": 7.645,
+    "notas": null,
+    "foto": "datos/fotos/800/af7264b5-0a68-4f57-a540-9d3bb8b7d49c.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/af7264b5-0a68-4f57-a540-9d3bb8b7d49c.webp",
+    "prediccion": {
+     "presencia": 0.943,
+     "tags": {
+      "missing_tactile_warning": 0.529,
+      "points_into_traffic": 0.071,
+      "narrow": 0.487,
+      "surface_problem": 0.472,
+      "not_enough_landing_space": 0.242,
+      "not_level_with_street": 0.817,
+      "pooled_water": 0.432
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5398391,
+     -34.4542133
+    ]
+   },
+   "properties": {
+    "id": "7b6d9e3d-ace8-4464-a2c4-cb32a6ac2c15",
+    "creado": "2026-12-11T19:59:36.430167+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.4051,
+     "y": 0.3471
+    },
+    "tags": [],
+    "precision_m": 5.299,
+    "notas": null,
+    "foto": "datos/fotos/800/7b6d9e3d-ace8-4464-a2c4-cb32a6ac2c15.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/7b6d9e3d-ace8-4464-a2c4-cb32a6ac2c15.webp",
+    "prediccion": {
+     "presencia": 0.95,
+     "tags": {
+      "missing_tactile_warning": 0.875,
+      "points_into_traffic": 0.55,
+      "narrow": 0.53,
+      "surface_problem": 0.782,
+      "not_enough_landing_space": 0.19,
+      "not_level_with_street": 0.631,
+      "pooled_water": 0.608
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5397628,
+     -34.4540938
+    ]
+   },
+   "properties": {
+    "id": "299fb73a-4400-4038-900d-6730786503fd",
+    "creado": "2026-12-11T20:00:13.397626+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.5827,
+     "y": 0.4437
+    },
+    "tags": [],
+    "precision_m": 8.337,
+    "notas": null,
+    "foto": "datos/fotos/800/299fb73a-4400-4038-900d-6730786503fd.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/299fb73a-4400-4038-900d-6730786503fd.webp",
+    "prediccion": {
+     "presencia": 0.8,
+     "tags": {
+      "missing_tactile_warning": 0.99,
+      "points_into_traffic": 0.209,
+      "narrow": 0.378,
+      "surface_problem": 0.608,
+      "not_enough_landing_space": 0.135,
+      "not_level_with_street": 0.799,
+      "pooled_water": 0.251
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5402712,
+     -34.4550396
+    ]
+   },
+   "properties": {
+    "id": "1577cf53-b195-4282-928c-23ebb70c4657",
+    "creado": "2026-12-11T20:02:13.17282+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.3775,
+     "y": 0.5006
+    },
+    "tags": [],
+    "precision_m": 7.765,
+    "notas": null,
+    "foto": "datos/fotos/800/1577cf53-b195-4282-928c-23ebb70c4657.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/1577cf53-b195-4282-928c-23ebb70c4657.webp",
+    "prediccion": {
+     "presencia": 0.939,
+     "tags": {
+      "missing_tactile_warning": 0.853,
+      "points_into_traffic": 0.411,
+      "narrow": 0.58,
+      "surface_problem": 0.433,
+      "not_enough_landing_space": 0.174,
+      "not_level_with_street": 0.774,
+      "pooled_water": 0.179
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5402336,
+     -34.455056
+    ]
+   },
+   "properties": {
+    "id": "4920a3ab-008e-4046-865e-b6c5611101a4",
+    "creado": "2026-12-11T20:02:35.91484+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.6623,
+     "y": 0.4753
+    },
+    "tags": [
+     "not_level_with_street"
+    ],
+    "precision_m": 7.264,
+    "notas": null,
+    "foto": "datos/fotos/800/4920a3ab-008e-4046-865e-b6c5611101a4.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/4920a3ab-008e-4046-865e-b6c5611101a4.webp",
+    "prediccion": {
+     "presencia": 0.739,
+     "tags": {
+      "missing_tactile_warning": 0.931,
+      "points_into_traffic": 0.397,
+      "narrow": 0.35,
+      "surface_problem": 0.229,
+      "not_enough_landing_space": 0.165,
+      "not_level_with_street": 0.717,
+      "pooled_water": 0.333
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5406264,
+     -34.4558109
+    ]
+   },
+   "properties": {
+    "id": "0543890c-4898-4841-8cfb-6312f190718c",
+    "creado": "2026-12-11T20:04:12.728743+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.2918,
+     "y": 0.5126
+    },
+    "tags": [],
+    "precision_m": 7.873,
+    "notas": null,
+    "foto": "datos/fotos/800/0543890c-4898-4841-8cfb-6312f190718c.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/0543890c-4898-4841-8cfb-6312f190718c.webp",
+    "prediccion": {
+     "presencia": 0.993,
+     "tags": {
+      "missing_tactile_warning": 0.894,
+      "points_into_traffic": 0.01,
+      "narrow": 0.648,
+      "surface_problem": 0.167,
+      "not_enough_landing_space": 0.126,
+      "not_level_with_street": 0.597,
+      "pooled_water": 0.866
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "narrow",
+      "not_level_with_street",
+      "pooled_water"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -58.5405982,
+     -34.4558171
+    ]
+   },
+   "properties": {
+    "id": "84d193f3-6368-41ff-b1e2-89637eeca48d",
+    "creado": "2026-12-11T20:04:28.340684+00:00",
+    "presencia": true,
+    "punto": {
+     "x": 0.5214,
+     "y": 0.3274
+    },
+    "tags": [],
+    "precision_m": 7.222,
+    "notas": null,
+    "foto": "datos/fotos/800/84d193f3-6368-41ff-b1e2-89637eeca48d.webp",
+    "foto_ancho": 450,
+    "foto_alto": 800,
+    "mini": "datos/fotos/240/84d193f3-6368-41ff-b1e2-89637eeca48d.webp",
+    "prediccion": {
+     "presencia": 0.974,
+     "tags": {
+      "missing_tactile_warning": 0.941,
+      "points_into_traffic": 0.388,
+      "narrow": 0.443,
+      "surface_problem": 0.612,
+      "not_enough_landing_space": 0.036,
+      "not_level_with_street": 0.649,
+      "pooled_water": 0.315
+     },
+     "umbrales": {
+      "missing_tactile_warning": 0.35,
+      "points_into_traffic": 0.35,
+      "narrow": 0.35,
+      "surface_problem": 0.35,
+      "not_enough_landing_space": 0.45,
+      "not_level_with_street": 0.35,
+      "pooled_water": 0.55
+     },
+     "marcados": [
+      "missing_tactile_warning",
+      "points_into_traffic",
+      "narrow",
+      "surface_problem",
+      "not_level_with_street"
+     ],
+     "modelo": "DINOv2-B a 378 px (res378_llrd, corrida v3), promedio de 5 modelos"
+    }
+   }
+  }
+ ]
+}
